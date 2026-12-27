@@ -340,7 +340,7 @@ Each is paired with what remains true if it is not done.
 | Discovery | System Network Configuration Discovery | `T1016` |
 | Discovery | Software Discovery: Security Software Discovery | `T1518.001` |
 | Credential access | Credentials from Password Stores | `T1555` |
-| Defense evasion | Impair Defenses: Disable or Modify Tools | `T1562.001` |
+| Defense impairment | Disable or Modify Tools | `T1685` |
 | Persistence | Scheduled Task/Job: Cron | `T1053.003` |
 | Defense evasion | Masquerading: Match Legitimate Name or Location | `T1036.005` |
 | Exfiltration | Exfiltration Over C2 Channel | `T1041` |
