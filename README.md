@@ -84,7 +84,7 @@ and system activity sharing the same table · distinguishing a failed technique 
 confidence labels per finding · alternative explanations tested and rejected · open questions kept open
 
 **Adversary tradecraft** — unauthenticated exploitation of a PHP handler · webshell with a covert header
-channel · credential theft from configuration and database · defense-evasion attempt against audit, Sysmon and
+channel · credential theft from configuration and database · defense-impairment attempt against audit, Sysmon and
 a log forwarder · cron persistence from RAM-backed `/dev/shm` · masquerading an implant as `/usr/bin/sleep`
 
 ## Executive summary
@@ -336,13 +336,13 @@ Each is paired with what remains true if it is not done.
 | Initial access | Exploit Public-Facing Application | `T1190` |
 | Persistence | Server Software Component: Web Shell | `T1505.003` |
 | Execution | Command and Scripting Interpreter: Unix Shell | `T1059.004` |
-| Defense evasion | Obfuscated Files or Information | `T1027` |
+| Stealth | Obfuscated Files or Information | `T1027` |
 | Discovery | System Network Configuration Discovery | `T1016` |
 | Discovery | Software Discovery: Security Software Discovery | `T1518.001` |
 | Credential access | Credentials from Password Stores | `T1555` |
 | Defense impairment | Disable or Modify Tools | `T1685` |
 | Persistence | Scheduled Task/Job: Cron | `T1053.003` |
-| Defense evasion | Masquerading: Match Legitimate Name or Location | `T1036.005` |
+| Stealth | Masquerading: Match Legitimate Name or Location | `T1036.005` |
 | Exfiltration | Exfiltration Over C2 Channel | `T1041` |
 
 **Indicators**
